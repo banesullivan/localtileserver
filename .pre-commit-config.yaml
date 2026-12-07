@@ -15,14 +15,14 @@ repos:
         args: [--branch, main]
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.16.6
+    rev: v0.17.6
     hooks:
       - id: ruff-format
       - id: ruff
         args: [--fix, --show-fixes]
 
   - repo: https://github.com/numpy/numpydoc
-    rev: v1.11.0rc0
+    rev: v1.11.0
     hooks:
       - id: numpydoc-validation
         exclude: tests/|doc/|localtileserver/_version\.py|localtileserver/__main__\.py
@@ -39,12 +39,12 @@ repos:
       - id: taplo-format
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.38.0
+    rev: 0.40.0
     hooks:
       - id: check-github-workflows
 
   - repo: https://github.com/kynan/nbstripout
-    rev: 0.9.1
+    rev: 0.9.2
     hooks:
       - id: nbstripout
         # Strip outputs + execution counts from every .ipynb so committed
